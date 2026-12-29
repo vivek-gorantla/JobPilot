@@ -65,11 +65,11 @@ export function PricingSection() {
       className="border-t border-border bg-secondary/35 py-20 sm:py-28 scroll-mt-20"
     >
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
-        <div className="mx-auto max-w-2xl text-center mb-14 space-y-3">
-          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-olive">
+        <div className="mx-auto max-w-3xl text-center mb-14 space-y-3">
+          <p className="text-xs font-bold uppercase tracking-[0.18em] text-olive">
             Simple pricing
           </p>
-          <h2 className="text-3xl font-semibold tracking-[-0.025em] text-forest sm:text-4xl">
+          <h2 className="text-4xl font-black tracking-[-0.045em] leading-[1.03] text-forest sm:text-5xl">
             Accessible plans built for students &amp; job seekers.
           </h2>
           <p className="text-sm sm:text-base text-forest/75">
@@ -91,8 +91,8 @@ export function PricingSection() {
               }}
               className={`relative flex flex-col rounded-2xl border p-7 transition-shadow ${
                 plan.highlighted
-                  ? "border-ochre/45 bg-forest text-cream shadow-[0_22px_54px_rgba(40,54,24,0.24)] overflow-hidden"
-                  : "border-border bg-card text-forest shadow-[0_2px_10px_rgba(40,54,24,0.04)] hover:border-ochre/60 hover:shadow-[0_14px_34px_rgba(40,54,24,0.1)]"
+                  ? "border-ochre/45 bg-forest text-cream shadow-[0_22px_54px_rgba(10,10,10,0.22)] overflow-hidden"
+                  : "border-border bg-card text-forest shadow-[0_2px_10px_rgba(10,10,10,0.04)] hover:border-ochre/60 hover:shadow-[0_14px_34px_rgba(10,10,10,0.1)]"
               }`}
             >
               {plan.highlighted && <SparkField tone="dark" className="opacity-45" />}
@@ -182,10 +182,10 @@ export function AboutSection() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-5 space-y-4">
-            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-copper">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-copper">
               Why JobPilot
             </p>
-            <h2 className="text-3xl font-semibold tracking-[-0.025em] text-forest sm:text-4xl leading-[1.14]">
+            <h2 className="text-3xl font-black tracking-[-0.04em] text-forest sm:text-4xl lg:text-[3rem] leading-[1.03]">
               Built for substance, not spam applications.
             </h2>
             <p className="text-base leading-relaxed text-forest/78">
@@ -222,7 +222,7 @@ export function AboutSection() {
                   viewport={{ once: true, amount: 0.3 }}
                   transition={{ duration: 0.45, delay: idx * 0.1 }}
                   whileHover={{ y: -6, transition: { type: "spring", stiffness: 360, damping: 18 } }}
-                  className="rounded-2xl border border-border bg-card p-5 space-y-3 shadow-[0_2px_8px_rgba(40,54,24,0.04)] hover:border-olive/45 hover:shadow-[0_12px_28px_rgba(40,54,24,0.09)]"
+                  className="rounded-2xl border border-border bg-card p-5 space-y-3 shadow-[0_2px_8px_rgba(10,10,10,0.04)] hover:border-olive/45 hover:shadow-[0_12px_28px_rgba(10,10,10,0.09)]"
                 >
                   <span className="flex size-9 items-center justify-center rounded-lg bg-olive/12 text-olive">
                     <Icon className="size-4.5" />
@@ -247,7 +247,7 @@ export function FinalCtaSection() {
   return (
     <section className="bg-cream pb-20 sm:pb-24">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
-        <div className="relative overflow-hidden rounded-3xl bg-forest px-6 py-14 text-center text-cream sm:px-12 sm:py-20 shadow-[0_24px_60px_rgba(40,54,24,0.25)]">
+        <div className="relative overflow-hidden rounded-3xl bg-forest px-6 py-14 text-center text-cream sm:px-12 sm:py-20 shadow-[0_24px_60px_rgba(10,10,10,0.24)]">
           {/* Drifting golden ochre & cream sparks */}
           <SparkField tone="dark" />
 
@@ -268,7 +268,7 @@ export function FinalCtaSection() {
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-ochre">
               Your career. On autopilot.
             </p>
-            <h2 className="text-3xl font-semibold tracking-[-0.025em] sm:text-4xl lg:text-5xl leading-[1.1]">
+            <h2 className="text-4xl font-black tracking-[-0.045em] sm:text-5xl lg:text-[3.75rem] leading-[1.02]">
               Ready to run a{" "}
               <JumpingText
                 text="sharper"

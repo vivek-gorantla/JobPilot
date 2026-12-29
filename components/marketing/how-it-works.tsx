@@ -36,11 +36,11 @@ export function HowItWorks() {
       className="border-y border-border bg-secondary/45 py-20 sm:py-24 scroll-mt-20 overflow-hidden"
     >
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
-        <div className="mx-auto max-w-2xl text-center mb-14 sm:mb-16 space-y-3">
-          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-olive">
+        <div className="mx-auto max-w-3xl text-center mb-14 sm:mb-16 space-y-3">
+          <p className="text-xs font-bold uppercase tracking-[0.18em] text-olive">
             How JobPilot works
           </p>
-          <h2 className="text-3xl font-semibold tracking-[-0.025em] text-forest sm:text-4xl">
+          <h2 className="text-4xl font-black tracking-[-0.045em] leading-[1.03] text-forest sm:text-5xl">
             From scattered tabs to a focused rhythm.
           </h2>
         </div>

@@ -61,7 +61,7 @@ export function HeroSection() {
       >
         <motion.path
           d="M-80 420C140 310 310 510 540 360C760 215 920 390 1280 180"
-          stroke="#DDA15E"
+          stroke="#669BBC"
           strokeWidth="1.2"
           strokeOpacity="0.55"
           initial={{ pathLength: 0, opacity: 0 }}
@@ -70,7 +70,7 @@ export function HeroSection() {
         />
         <motion.path
           d="M-60 460C180 350 360 540 600 395C820 260 980 415 1280 230"
-          stroke="#606C38"
+          stroke="#003049"
           strokeWidth="1"
           strokeOpacity="0.28"
           strokeDasharray="6 8"
@@ -82,7 +82,7 @@ export function HeroSection() {
           cx="960"
           cy="140"
           r="190"
-          fill="#DDA15E"
+          fill="#669BBC"
           fillOpacity="0.11"
           animate={{ scale: [1, 1.07, 1], opacity: [0.09, 0.14, 0.09] }}
           transition={{ duration: 6.5, repeat: Infinity, ease: "easeInOut" }}
@@ -91,7 +91,7 @@ export function HeroSection() {
           cx="140"
           cy="490"
           r="150"
-          fill="#606C38"
+          fill="#003049"
           fillOpacity="0.08"
           animate={{ scale: [1, 1.1, 1], opacity: [0.07, 0.12, 0.07] }}
           transition={{ duration: 7.5, repeat: Infinity, ease: "easeInOut" }}
@@ -107,7 +107,7 @@ export function HeroSection() {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               transition={{ duration: 0.45, type: "spring", stiffness: 260 }}
               whileHover={{ scale: 1.03 }}
-              className="inline-flex items-center gap-2 rounded-full border border-olive/35 bg-card px-3.5 py-1.5 shadow-[0_2px_10px_rgba(40,54,24,0.06)]"
+              className="inline-flex items-center gap-2 rounded-full border border-olive/35 bg-card px-3.5 py-1.5 shadow-[0_2px_10px_rgba(10,10,10,0.06)]"
             >
               <span className="relative flex size-2">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-copper opacity-75" />
@@ -118,7 +118,7 @@ export function HeroSection() {
               </span>
             </motion.div>
 
-            <h1 className="text-4xl font-semibold tracking-[-0.03em] leading-[1.08] text-forest sm:text-5xl lg:text-[3.75rem]">
+            <h1 className="text-5xl font-black tracking-[-0.045em] leading-[0.98] text-forest sm:text-6xl lg:text-[4.65rem]">
               <motion.span
                 initial={{ opacity: 0, y: 18 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -202,7 +202,7 @@ export function HeroSection() {
                   asChild
                   variant="forest"
                   size="lg"
-                  className="relative overflow-hidden h-12 rounded-lg px-6 text-sm font-medium shadow-[0_8px_22px_rgba(40,54,24,0.22)]"
+                  className="relative overflow-hidden h-12 rounded-lg px-6 text-sm font-medium shadow-[0_8px_22px_rgba(10,10,10,0.2)]"
                 >
                   <Link href="/signup">
                     <span
@@ -246,19 +246,19 @@ export function HeroSection() {
               initial={{ opacity: 0, y: 28, scale: 0.95 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}
               transition={{ duration: 0.7, delay: 0.18, type: "spring", stiffness: 120, damping: 18 }}
-              className="relative mx-auto max-w-[580px] pt-6 pb-10 sm:px-6"
+              className="relative mx-auto max-w-[580px] pt-10 pb-14 sm:pt-14 sm:pb-16 sm:px-6"
             >
               {/* Gently swaying angled backdrop plate */}
               <motion.div
                 aria-hidden="true"
                 animate={{ rotate: [-2.4, -1.2, -2.4] }}
                 transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
-                className="hidden sm:block absolute inset-x-10 top-10 bottom-14 rounded-2xl border border-ochre/45 bg-ochre/20"
+                className="hidden sm:block absolute inset-x-10 top-16 bottom-20 rounded-2xl border border-ochre/45 bg-ochre/20"
               />
 
               {/* Primary Workspace Mockup with pointer tilt & warm spotlight */}
               <TiltCard>
-                <div className="relative rounded-2xl border border-border bg-card shadow-[0_24px_60px_rgba(40,54,24,0.14)] overflow-hidden">
+                <div className="relative rounded-2xl border border-border bg-card shadow-[0_24px_60px_rgba(10,10,10,0.12)] overflow-hidden">
                   {/* Window Chrome */}
                   <div className="flex items-center justify-between border-b border-border bg-forest px-4 py-3 text-cream">
                     <div className="flex items-center gap-2">
@@ -341,11 +341,10 @@ export function HeroSection() {
                             x: 4,
                             transition: { type: "spring", stiffness: 400, damping: 20 },
                           }}
-                          className={`flex items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 transition-colors ${
-                            idx === 0
-                              ? "border-olive/45 bg-olive/[0.07]"
-                              : "border-border bg-card hover:border-ochre/60"
-                          }`}
+                          className={`flex items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 transition-colors ${idx === 0
+                            ? "border-olive/45 bg-olive/[0.07]"
+                            : "border-border bg-card hover:border-ochre/60"
+                            }`}
                         >
                           <div className="flex items-center gap-3 min-w-0">
                             <span className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-secondary border border-border text-forest">
@@ -365,13 +364,12 @@ export function HeroSection() {
                           </div>
                           <div className="flex shrink-0 flex-col items-end gap-0.5">
                             <span
-                              className={`text-xs font-bold tabular-nums ${
-                                job.score >= 85
-                                  ? "text-olive"
-                                  : job.score >= 80
-                                    ? "text-copper"
-                                    : "text-forest/70"
-                              }`}
+                              className={`text-xs font-bold tabular-nums ${job.score >= 85
+                                ? "text-olive"
+                                : job.score >= 80
+                                  ? "text-copper"
+                                  : "text-forest/70"
+                                }`}
                             >
                               {job.score}% match
                             </span>
@@ -400,9 +398,8 @@ export function HeroSection() {
                             initial={{ scaleX: 0 }}
                             animate={{ scaleX: 1 }}
                             transition={{ duration: 0.5, delay: 0.7 + step * 0.14 }}
-                            className={`h-1.5 origin-left rounded-full ${
-                              step < 3 ? "bg-olive" : "bg-ochre animate-pulse"
-                            }`}
+                            className={`h-1.5 origin-left rounded-full ${step < 3 ? "bg-olive" : "bg-ochre animate-pulse"
+                              }`}
                           />
                         ))}
                       </div>
@@ -415,9 +412,9 @@ export function HeroSection() {
               <FloatingCard
                 amplitude={10}
                 duration={4.8}
-                className="mt-4 sm:mt-0 sm:absolute sm:bottom-2 sm:-left-4 w-full sm:w-56 z-20"
+                className="mt-4 sm:mt-0 sm:absolute sm:bottom-0 sm:-left-6 w-full sm:w-56 z-20"
               >
-                <div className="rounded-xl border border-border bg-card p-3.5 shadow-[0_14px_34px_rgba(40,54,24,0.16)] sm:-rotate-2">
+                <div className="rounded-xl border border-border bg-card p-3.5 shadow-[0_14px_34px_rgba(10,10,10,0.14)] sm:-rotate-2">
                   <div className="flex items-center gap-2.5">
                     <span className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-copper/15 text-copper">
                       <FileText className="size-4" />
@@ -449,9 +446,9 @@ export function HeroSection() {
                 amplitude={9}
                 duration={5.4}
                 delay={0.6}
-                className="mt-3 sm:mt-0 sm:absolute sm:top-0 sm:-right-3 w-full sm:w-56 z-20"
+                className="mt-3 sm:mt-0 sm:absolute sm:-top-1 sm:-right-6 w-full sm:w-56 z-20"
               >
-                <div className="rounded-xl border border-ochre/60 bg-forest px-3.5 py-3 text-cream shadow-[0_16px_34px_rgba(40,54,24,0.26)] sm:rotate-2">
+                <div className="rounded-xl border border-ochre/60 bg-forest px-3.5 py-3 text-cream shadow-[0_16px_34px_rgba(10,10,10,0.24)] sm:rotate-2">
                   <div className="flex items-start gap-2.5">
                     <motion.span
                       animate={{ rotate: [0, 14, -14, 0], scale: [1, 1.15, 1] }}

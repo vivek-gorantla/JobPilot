@@ -38,7 +38,7 @@ function IllustrationFrame({
 
   return (
     <TiltCard>
-      <div className="relative overflow-hidden rounded-2xl border border-border bg-gradient-to-br from-card via-cream to-secondary/60 p-6 sm:p-8 shadow-[0_14px_40px_rgba(40,54,24,0.08)] transition-shadow duration-300 group-hover:shadow-[0_22px_54px_rgba(40,54,24,0.14)]">
+      <div className="relative overflow-hidden rounded-2xl border border-border bg-gradient-to-br from-card via-cream to-secondary/60 p-6 sm:p-8 shadow-[0_14px_40px_rgba(10,10,10,0.07)] transition-shadow duration-300 group-hover:shadow-[0_22px_54px_rgba(10,10,10,0.12)]">
         {/* Breathing ambient glow */}
         <motion.div
           aria-hidden="true"
@@ -51,7 +51,7 @@ function IllustrationFrame({
           className="pointer-events-none absolute inset-0 opacity-[0.35]"
           style={{
             backgroundImage:
-              "radial-gradient(#606c38 0.7px, transparent 0.7px)",
+              "radial-gradient(#003049 0.7px, transparent 0.7px)",
             backgroundSize: "20px 20px",
           }}
         />
@@ -224,7 +224,7 @@ export function ResumeTailorIllustration() {
             rotate: { duration: 10, repeat: Infinity, ease: "linear" },
             scale: { duration: 2.6, repeat: Infinity, ease: "easeInOut" },
           }}
-          className="relative z-20 mx-auto sm:mx-0 flex size-10 shrink-0 items-center justify-center rounded-full border-2 border-ochre bg-forest text-ochre shadow-[0_0_20px_rgba(221,161,94,0.45)]"
+          className="relative z-20 mx-auto sm:mx-0 flex size-10 shrink-0 items-center justify-center rounded-full border-2 border-ochre bg-forest text-ochre shadow-[0_0_20px_rgba(102,155,188,0.45)]"
         >
           <Sparkles className="size-4" />
         </motion.div>
@@ -233,7 +233,7 @@ export function ResumeTailorIllustration() {
         <motion.div
           whileHover={{ y: -5, rotate: 0 }}
           transition={{ type: "spring", stiffness: 280, damping: 18 }}
-          className="relative z-10 flex-1 rounded-xl border border-olive/45 bg-card p-4 shadow-[0_18px_40px_rgba(40,54,24,0.14)] sm:rotate-1 sm:-ml-4"
+          className="relative z-10 flex-1 rounded-xl border border-olive/45 bg-card p-4 shadow-[0_18px_40px_rgba(10,10,10,0.12)] sm:rotate-1 sm:-ml-4"
         >
           <div className="flex items-center justify-between gap-2 pb-2.5 border-b border-border">
             <div>
@@ -296,7 +296,7 @@ export function ResumeTailorIllustration() {
 export function CopilotApplyIllustration() {
   return (
     <IllustrationFrame accent="copper">
-      <div className="mx-auto max-w-[440px] rounded-xl border border-border bg-card shadow-[0_18px_40px_rgba(40,54,24,0.12)] overflow-hidden">
+      <div className="mx-auto max-w-[440px] rounded-xl border border-border bg-card shadow-[0_18px_40px_rgba(10,10,10,0.11)] overflow-hidden">
         <div className="flex items-center gap-2 border-b border-border bg-secondary/70 px-3.5 py-2.5">
           <div className="flex items-center gap-1">
             <span className="size-2 rounded-full bg-copper/70" />
@@ -395,7 +395,7 @@ export function MatchScoreIllustration() {
   return (
     <IllustrationFrame accent="olive">
       <div className="mx-auto max-w-[440px] space-y-3.5">
-        <div className="flex flex-col sm:flex-row items-center gap-5 rounded-xl border border-border bg-card p-5 shadow-[0_14px_36px_rgba(40,54,24,0.1)]">
+        <div className="flex flex-col sm:flex-row items-center gap-5 rounded-xl border border-border bg-card p-5 shadow-[0_14px_36px_rgba(10,10,10,0.09)]">
           {/* Animated radial stroke gauge */}
           <div className="relative flex size-28 shrink-0 items-center justify-center">
             <svg viewBox="0 0 110 110" className="size-full -rotate-90">
@@ -404,7 +404,7 @@ export function MatchScoreIllustration() {
                 cy="55"
                 r={radius}
                 fill="none"
-                stroke="#E4DEC0"
+                stroke="#E5E7EB"
                 strokeWidth="10"
               />
               <motion.circle
@@ -412,7 +412,7 @@ export function MatchScoreIllustration() {
                 cy="55"
                 r={radius}
                 fill="none"
-                stroke="#606C38"
+                stroke="#003049"
                 strokeWidth="10"
                 strokeLinecap="round"
                 strokeDasharray={circumference}
@@ -542,7 +542,7 @@ export function PipelineKanbanIllustration() {
 
   return (
     <IllustrationFrame accent="ochre">
-      <div className="rounded-xl border border-border bg-card p-3.5 shadow-[0_14px_36px_rgba(40,54,24,0.1)]">
+      <div className="rounded-xl border border-border bg-card p-3.5 shadow-[0_14px_36px_rgba(10,10,10,0.09)]">
         <div className="flex items-center justify-between pb-3 mb-3 border-b border-border">
           <div className="flex items-center gap-2">
             <Briefcase className="size-3.5 text-olive" />
@@ -592,7 +592,7 @@ export function PipelineKanbanIllustration() {
                     }}
                     className={`rounded-md border p-2 bg-card shadow-xs cursor-pointer ${
                       col.label === "Offer"
-                        ? "border-olive/50 shadow-[0_4px_12px_rgba(96,108,56,0.18)]"
+                        ? "border-olive/50 shadow-[0_4px_12px_rgba(0,48,73,0.16)]"
                         : col.label === "Interview"
                           ? "border-copper/45"
                           : "border-border"

@@ -11,12 +11,12 @@ export function BrandLogo({
   showAiSuffix = true,
   className,
 }: BrandLogoProps) {
-  const textColor = tone === "light" ? "text-cream" : "text-forest";
-  const subColor = tone === "light" ? "text-ochre" : "text-copper";
-  const ringBg =
-    tone === "light"
-      ? "bg-olive/90 border-ochre/40"
-      : "bg-forest border-forest/15";
+  const isLight = tone === "light";
+  const textColor = isLight ? "text-white" : "text-black";
+  const subColor = isLight ? "text-white/70" : "text-neutral-600";
+  const ringBg = isLight
+    ? "bg-white border-white/20 text-black"
+    : "bg-black border-black/15 text-white";
 
   return (
     <span
@@ -39,20 +39,14 @@ export function BrandLogo({
             cx="12"
             cy="12"
             r="8.5"
-            stroke="#DDA15E"
+            stroke="currentColor"
             strokeWidth="1.2"
-            strokeOpacity="0.55"
+            strokeOpacity="0.4"
             strokeDasharray="2 2"
           />
           <path
             d="M6.5 13.8L17.5 6.8L13.6 17.8L11.2 12.8L6.5 13.8Z"
-            fill="#FEFAE0"
-          />
-          <path
-            d="M11.2 12.8L17.5 6.8"
-            stroke="#DDA15E"
-            strokeWidth="1.4"
-            strokeLinecap="round"
+            fill="currentColor"
           />
         </svg>
       </span>

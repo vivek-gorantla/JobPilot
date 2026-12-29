@@ -29,17 +29,12 @@ function createPrismaClient(): PrismaClient {
   const adapter = new PrismaPg(pool);
   return new PrismaClient({
     adapter,
-    log:
-      process.env.NODE_ENV === "development"
-        ? ["error", "warn"]
-        : ["error"],
+    log: process.env.NODE_ENV === "development" ? ["error", "warn"] : ["error"],
   });
 }
 
 /**
  * Lazy-initialized Prisma 7 singleton backed by @prisma/adapter-pg.
- * Defers requiring DATABASE_URL until the first actual database query so
- * builds and unconfigured marketing pages never crash at import time.
  */
 export function getPrisma(): PrismaClient {
   if (!globalForPrisma.prisma) {
@@ -47,5 +42,17 @@ export function getPrisma(): PrismaClient {
   }
   return globalForPrisma.prisma;
 }
+
+/**
+ * Proxy wrapper so callers (including Better Auth prismaAdapter) can pass `prisma`
+ * safely without forcing DATABASE_URL resolution at module import time.
+ */
+export const prisma = new Proxy({} as PrismaClient, {
+  get(_target, prop, receiver) {
+    const client = getPrisma();
+    const value = Reflect.get(client, prop, receiver);
+    return typeof value === "function" ? value.bind(client) : value;
+  },
+});
 
 export { PrismaClient };

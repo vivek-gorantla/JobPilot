@@ -5,138 +5,149 @@
 
 /*
  * JobPilot AI Brand Palette
- * - Deep Forest:  #283618
- * - Olive Moss:   #606C38
- * - Warm Cream:   #FEFAE0
- * - Warm Ochre:   #DDA15E
- * - Burnt Copper: #BC6C25
+ * Primary: Black (#0A0A0A) & Pure White (#FFFFFF)
+ * Additional Styling Accents:
+ * - Deep Crimson:   #780000
+ * - Scarlet Red:    #C1121F
+ * - Prussian Navy:  #003049
+ * - Steel Sky Blue: #669BBC
  */
 
 :root {
   --radius: 0.75rem;
 
-  /* Raw brand tokens for direct utility access */
-  --brand-forest: #283618;
-  --brand-olive: #606c38;
-  --brand-cream: #fefae0;
-  --brand-ochre: #dda15e;
-  --brand-copper: #bc6c25;
-  --brand-copper-hover: #9a5519;
+  /* Explicit new brand tokens */
+  --brand-black: #0a0a0a;
+  --brand-white: #ffffff;
+  --brand-crimson: #780000;
+  --brand-scarlet: #c1121f;
+  --brand-navy: #003049;
+  --brand-sky: #669bbc;
 
-  /* Semantic shadcn/ui surface & text tokens (Warm Editorial Light) */
-  --background: #fefae0;
-  --foreground: #283618;
-  --card: #fffdf7;
-  --card-foreground: #283618;
-  --popover: #fffdf7;
-  --popover-foreground: #283618;
+  /* Legacy semantic slot mappings kept in sync so every component inherits cleanly */
+  --brand-forest: #0a0a0a;
+  --brand-olive: #003049;
+  --brand-cream: #ffffff;
+  --brand-ochre: #669bbc;
+  --brand-copper: #c1121f;
+  --brand-copper-hover: #780000;
 
-  /* Primary CTA: Burnt Copper (darkened slightly on text/hover for crisp contrast) */
-  --primary: #bc6c25;
-  --primary-foreground: #fefae0;
+  /* Semantic shadcn/ui surface & text tokens (Crisp Black & White Light) */
+  --background: #ffffff;
+  --foreground: #0a0a0a;
+  --card: #ffffff;
+  --card-foreground: #0a0a0a;
+  --popover: #ffffff;
+  --popover-foreground: #0a0a0a;
 
-  /* Secondary: Soft Olive-tinted cream surface */
-  --secondary: #f2edce;
-  --secondary-foreground: #283618;
+  /* Primary accent: Scarlet Red (hover Deep Crimson) */
+  --primary: #c1121f;
+  --primary-foreground: #ffffff;
 
-  /* Muted */
-  --muted: #f4efd2;
-  --muted-foreground: #5c6348;
+  /* Secondary / Muted neutral cool surfaces */
+  --secondary: #f4f5f7;
+  --secondary-foreground: #0a0a0a;
+  --muted: #f4f5f7;
+  --muted-foreground: #52525b;
 
-  /* Accent: Warm Ochre */
-  --accent: #dda15e;
-  --accent-foreground: #283618;
+  /* Accent: Steel Sky Blue */
+  --accent: #669bbc;
+  --accent-foreground: #0a0a0a;
 
-  /* Olive brand accent / success */
-  --olive: #606c38;
-  --olive-foreground: #fefae0;
-  --success: #606c38;
-  --success-foreground: #fefae0;
-  --warning: #dda15e;
-  --warning-foreground: #283618;
+  /* Semantic status hues mapped strictly to the 4 accents */
+  --olive: #003049;
+  --olive-foreground: #ffffff;
+  --success: #003049;
+  --success-foreground: #ffffff;
+  --warning: #669bbc;
+  --warning-foreground: #0a0a0a;
 
-  /* Harmonized muted terracotta for destructive actions */
-  --destructive: #b44c36;
-  --destructive-foreground: #fefae0;
+  --destructive: #c1121f;
+  --destructive-foreground: #ffffff;
 
-  /* Borders & Focus */
-  --border: #e4dec0;
-  --input: #d9d1ab;
-  --ring: #dda15e;
+  /* Hairline neutral borders & Steel Sky focus ring */
+  --border: #e5e7eb;
+  --input: #d4d4d8;
+  --ring: #669bbc;
 
   /* Charts */
-  --chart-1: #606c38;
-  --chart-2: #bc6c25;
-  --chart-3: #dda15e;
-  --chart-4: #283618;
-  --chart-5: #8c9658;
+  --chart-1: #003049;
+  --chart-2: #c1121f;
+  --chart-3: #669bbc;
+  --chart-4: #0a0a0a;
+  --chart-5: #780000;
 
-  /* Deep Forest Sidebar */
-  --sidebar: #283618;
-  --sidebar-foreground: #fefae0;
-  --sidebar-primary: #dda15e;
-  --sidebar-primary-foreground: #283618;
-  --sidebar-accent: #384a22;
-  --sidebar-accent-foreground: #fefae0;
-  --sidebar-border: #3a4a26;
-  --sidebar-ring: #dda15e;
+  /* Jet Black + Deep Navy Sidebar */
+  --sidebar: #0a0a0a;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #669bbc;
+  --sidebar-primary-foreground: #0a0a0a;
+  --sidebar-accent: #132230;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #1f2937;
+  --sidebar-ring: #669bbc;
 }
 
 .dark {
-  --background: #1b2410;
-  --foreground: #fefae0;
-  --card: #243016;
-  --card-foreground: #fefae0;
-  --popover: #243016;
-  --popover-foreground: #fefae0;
+  --background: #0a0a0a;
+  --foreground: #ffffff;
+  --card: #111318;
+  --card-foreground: #ffffff;
+  --popover: #111318;
+  --popover-foreground: #ffffff;
 
-  --primary: #dda15e;
-  --primary-foreground: #283618;
+  --primary: #c1121f;
+  --primary-foreground: #ffffff;
 
-  --secondary: #313f1e;
-  --secondary-foreground: #fefae0;
+  --secondary: #181c24;
+  --secondary-foreground: #ffffff;
+  --muted: #181c24;
+  --muted-foreground: #a1a1aa;
 
-  --muted: #2e3b1c;
-  --muted-foreground: #cbd0b4;
+  --accent: #669bbc;
+  --accent-foreground: #0a0a0a;
 
-  --accent: #bc6c25;
-  --accent-foreground: #fefae0;
+  --olive: #669bbc;
+  --olive-foreground: #0a0a0a;
+  --success: #669bbc;
+  --success-foreground: #0a0a0a;
+  --warning: #669bbc;
+  --warning-foreground: #0a0a0a;
 
-  --olive: #7a8a49;
-  --olive-foreground: #fefae0;
-  --success: #7a8a49;
-  --success-foreground: #fefae0;
-  --warning: #dda15e;
-  --warning-foreground: #283618;
+  --destructive: #c1121f;
+  --destructive-foreground: #ffffff;
 
-  --destructive: #c9624a;
-  --destructive-foreground: #fefae0;
+  --border: #27272a;
+  --input: #3f3f46;
+  --ring: #669bbc;
 
-  --border: #3b4b26;
-  --input: #43542d;
-  --ring: #dda15e;
+  --chart-1: #669bbc;
+  --chart-2: #c1121f;
+  --chart-3: #003049;
+  --chart-4: #ffffff;
+  --chart-5: #780000;
 
-  --chart-1: #8c9c55;
-  --chart-2: #dda15e;
-  --chart-3: #bc6c25;
-  --chart-4: #fefae0;
-  --chart-5: #606c38;
-
-  --sidebar: #161e0d;
-  --sidebar-foreground: #fefae0;
-  --sidebar-primary: #dda15e;
-  --sidebar-primary-foreground: #283618;
-  --sidebar-accent: #283618;
-  --sidebar-accent-foreground: #fefae0;
-  --sidebar-border: #2c381c;
-  --sidebar-ring: #dda15e;
+  --sidebar: #050505;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #669bbc;
+  --sidebar-primary-foreground: #0a0a0a;
+  --sidebar-accent: #003049;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #1f2937;
+  --sidebar-ring: #669bbc;
 }
 
 @theme inline {
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
 
-  /* Custom brand palette utilities: bg-forest, text-olive, bg-cream, etc. */
+  /* Direct new palette utilities */
+  --color-crimson: var(--brand-crimson);
+  --color-scarlet: var(--brand-scarlet);
+  --color-navy: var(--brand-navy);
+  --color-sky: var(--brand-sky);
+
+  /* Mapped semantic utilities used across existing components */
   --color-forest: var(--brand-forest);
   --color-olive: var(--brand-olive);
   --color-olive-foreground: var(--olive-foreground);
@@ -197,7 +208,7 @@
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground font-sans antialiased selection:bg-ochre/40 selection:text-forest;
+    @apply bg-background text-foreground font-sans antialiased selection:bg-sky/30 selection:text-foreground;
   }
 }
 

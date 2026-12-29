@@ -45,7 +45,7 @@ export function MarketingNavbar() {
       className={cn(
         "sticky top-0 z-50 w-full transition-all duration-300",
         scrolled
-          ? "bg-cream/95 backdrop-blur-md border-b border-border shadow-[0_4px_20px_rgba(40,54,24,0.06)]"
+          ? "bg-cream/95 backdrop-blur-md border-b border-border shadow-[0_4px_20px_rgba(10,10,10,0.06)]"
           : "bg-cream/80 border-b border-border/60"
       )}
     >

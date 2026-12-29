@@ -61,14 +61,14 @@ export function ProductShowcase() {
   return (
     <section className="bg-cream py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
-        <div className="mx-auto max-w-2xl text-center mb-12 sm:mb-14 space-y-4">
-          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-copper">
+        <div className="mx-auto max-w-3xl text-center mb-12 sm:mb-14 space-y-4">
+          <p className="text-xs font-bold uppercase tracking-[0.18em] text-copper">
             Workspace preview
           </p>
-          <h2 className="text-3xl font-semibold tracking-[-0.025em] text-forest sm:text-4xl lg:text-[2.6rem] leading-[1.12]">
+          <h2 className="text-4xl font-black tracking-[-0.045em] text-forest sm:text-5xl lg:text-[3.35rem] leading-[1.02]">
             Your entire career search. One intelligent workspace.
           </h2>
-          <p className="text-sm sm:text-base text-forest/75 leading-relaxed">
+          <p className="mx-auto max-w-xl text-sm sm:text-base text-forest/75 leading-relaxed">
             An illustrative preview of how your profile, job matches, tailored
             resumes, and application progress come together inside JobPilot.
           </p>
@@ -79,7 +79,7 @@ export function ProductShowcase() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.15 }}
           transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-          className="rounded-2xl border border-border bg-card shadow-[0_28px_70px_rgba(40,54,24,0.13)] overflow-hidden"
+          className="rounded-2xl border border-border bg-card shadow-[0_28px_70px_rgba(10,10,10,0.12)] overflow-hidden"
         >
           {/* Window Bar */}
           <div className="flex flex-wrap items-center justify-between gap-3 border-b border-border bg-secondary/60 px-4 py-3 sm:px-6">
@@ -202,7 +202,7 @@ export function ProductShowcase() {
                         cy="18"
                         r="14"
                         fill="none"
-                        stroke="#E4DEC0"
+                        stroke="#E5E7EB"
                         strokeWidth="4"
                       />
                       <motion.circle
@@ -210,7 +210,7 @@ export function ProductShowcase() {
                         cy="18"
                         r="14"
                         fill="none"
-                        stroke="#606C38"
+                        stroke="#003049"
                         strokeWidth="4"
                         strokeLinecap="round"
                         strokeDasharray="88"
