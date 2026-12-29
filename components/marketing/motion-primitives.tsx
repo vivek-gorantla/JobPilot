@@ -26,23 +26,23 @@ interface SparkSpec {
 }
 
 const LIGHT_SPARKS: SparkSpec[] = [
-  { id: 1, x: "8%", y: "18%", size: 12, delay: 0, duration: 2.8, color: "#DDA15E", kind: "star" },
-  { id: 2, x: "18%", y: "72%", size: 8, delay: 0.7, duration: 3.4, color: "#BC6C25", kind: "dot" },
-  { id: 3, x: "32%", y: "12%", size: 10, delay: 1.3, duration: 3.1, color: "#606C38", kind: "star" },
-  { id: 4, x: "48%", y: "24%", size: 7, delay: 0.4, duration: 2.9, color: "#DDA15E", kind: "dot" },
-  { id: 5, x: "64%", y: "10%", size: 13, delay: 1.1, duration: 3.6, color: "#BC6C25", kind: "star" },
-  { id: 6, x: "78%", y: "22%", size: 9, delay: 0.2, duration: 2.7, color: "#DDA15E", kind: "dot" },
-  { id: 7, x: "90%", y: "16%", size: 14, delay: 0.9, duration: 3.3, color: "#BC6C25", kind: "star" },
-  { id: 8, x: "88%", y: "76%", size: 10, delay: 1.5, duration: 3.0, color: "#606C38", kind: "star" },
-  { id: 9, x: "42%", y: "84%", size: 8, delay: 0.6, duration: 3.5, color: "#DDA15E", kind: "dot" },
-  { id: 10, x: "95%", y: "48%", size: 7, delay: 1.8, duration: 2.6, color: "#DDA15E", kind: "dot" },
-  { id: 11, x: "4%", y: "52%", size: 9, delay: 1.0, duration: 3.2, color: "#BC6C25", kind: "star" },
-  { id: 12, x: "55%", y: "88%", size: 11, delay: 0.3, duration: 3.4, color: "#DDA15E", kind: "star" },
+  { id: 1, x: "8%", y: "18%", size: 12, delay: 0, duration: 2.8, color: "#669BBC", kind: "star" },
+  { id: 2, x: "18%", y: "72%", size: 8, delay: 0.7, duration: 3.4, color: "#C1121F", kind: "dot" },
+  { id: 3, x: "32%", y: "12%", size: 10, delay: 1.3, duration: 3.1, color: "#003049", kind: "star" },
+  { id: 4, x: "48%", y: "24%", size: 7, delay: 0.4, duration: 2.9, color: "#669BBC", kind: "dot" },
+  { id: 5, x: "64%", y: "10%", size: 13, delay: 1.1, duration: 3.6, color: "#C1121F", kind: "star" },
+  { id: 6, x: "78%", y: "22%", size: 9, delay: 0.2, duration: 2.7, color: "#669BBC", kind: "dot" },
+  { id: 7, x: "90%", y: "16%", size: 14, delay: 0.9, duration: 3.3, color: "#780000", kind: "star" },
+  { id: 8, x: "88%", y: "76%", size: 10, delay: 1.5, duration: 3.0, color: "#003049", kind: "star" },
+  { id: 9, x: "42%", y: "84%", size: 8, delay: 0.6, duration: 3.5, color: "#669BBC", kind: "dot" },
+  { id: 10, x: "95%", y: "48%", size: 7, delay: 1.8, duration: 2.6, color: "#C1121F", kind: "dot" },
+  { id: 11, x: "4%", y: "52%", size: 9, delay: 1.0, duration: 3.2, color: "#003049", kind: "star" },
+  { id: 12, x: "55%", y: "88%", size: 11, delay: 0.3, duration: 3.4, color: "#669BBC", kind: "star" },
 ];
 
 const DARK_SPARKS: SparkSpec[] = LIGHT_SPARKS.map((s) => ({
   ...s,
-  color: s.id % 3 === 0 ? "#FEFAE0" : s.id % 2 === 0 ? "#BC6C25" : "#DDA15E",
+  color: s.id % 3 === 0 ? "#FFFFFF" : s.id % 2 === 0 ? "#C1121F" : "#669BBC",
 }));
 
 export function SparkField({
@@ -333,7 +333,7 @@ export function TiltCard({
           background: useTransform(
             [spotlightX, spotlightY],
             ([x, y]) =>
-              `radial-gradient(360px circle at ${x} ${y}, rgba(221, 161, 94, 0.16), transparent 65%)`
+              `radial-gradient(360px circle at ${x} ${y}, rgba(102, 155, 188, 0.16), transparent 65%)`
           ),
         }}
       />

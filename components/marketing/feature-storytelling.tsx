@@ -115,14 +115,14 @@ export function FeatureStorytelling() {
     >
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         {/* Section Intro */}
-        <div className="mx-auto max-w-2xl text-center mb-16 sm:mb-24 space-y-4">
-          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-copper">
+        <div className="mx-auto max-w-3xl text-center mb-16 sm:mb-24 space-y-5">
+          <p className="text-xs font-bold uppercase tracking-[0.18em] text-copper">
             Everything you need, thoughtfully connected
           </p>
-          <h2 className="text-3xl font-semibold tracking-[-0.025em] text-forest sm:text-4xl lg:text-[2.65rem] leading-[1.12]">
+          <h2 className="text-4xl font-black tracking-[-0.045em] text-forest sm:text-5xl lg:text-[3.75rem] leading-[1.0]">
             A calmer, smarter way to navigate your job search.
           </h2>
-          <p className="text-base text-forest/75 leading-relaxed">
+          <p className="mx-auto max-w-xl text-base text-forest/75 leading-relaxed">
             Every step — from discovering a role to tracking an interview —
             shares one verified profile so you never repeat yourself.
           </p>
@@ -144,18 +144,16 @@ export function FeatureStorytelling() {
               >
                 {/* Illustration column */}
                 <div
-                  className={`lg:col-span-6 ${
-                    isImageLeft ? "lg:order-1" : "lg:order-2"
-                  }`}
+                  className={`lg:col-span-6 ${isImageLeft ? "lg:order-1" : "lg:order-2"
+                    }`}
                 >
                   {feature.illustration}
                 </div>
 
                 {/* Content column */}
                 <div
-                  className={`lg:col-span-6 space-y-6 ${
-                    isImageLeft ? "lg:order-2" : "lg:order-1"
-                  }`}
+                  className={`lg:col-span-6 space-y-6 ${isImageLeft ? "lg:order-2" : "lg:order-1"
+                    }`}
                 >
                   <div className="inline-flex items-center gap-2.5">
                     <span className="font-mono text-xs font-semibold text-copper tabular-nums">
@@ -167,7 +165,7 @@ export function FeatureStorytelling() {
                     </span>
                   </div>
 
-                  <h3 className="text-2xl font-semibold tracking-[-0.02em] leading-[1.18] text-forest sm:text-3xl lg:text-[2.15rem]">
+                  <h3 className="text-3xl font-black tracking-[-0.042em] leading-[1.01] text-forest sm:text-4xl lg:text-[3.35rem]">
                     {feature.headline}
                   </h3>
 
