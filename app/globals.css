@@ -1,26 +1,206 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * JobPilot AI Brand Palette
+ * - Deep Forest:  #283618
+ * - Olive Moss:   #606C38
+ * - Warm Cream:   #FEFAE0
+ * - Warm Ochre:   #DDA15E
+ * - Burnt Copper: #BC6C25
+ */
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --radius: 0.75rem;
+
+  /* Raw brand tokens for direct utility access */
+  --brand-forest: #283618;
+  --brand-olive: #606c38;
+  --brand-cream: #fefae0;
+  --brand-ochre: #dda15e;
+  --brand-copper: #bc6c25;
+  --brand-copper-hover: #9a5519;
+
+  /* Semantic shadcn/ui surface & text tokens (Warm Editorial Light) */
+  --background: #fefae0;
+  --foreground: #283618;
+  --card: #fffdf7;
+  --card-foreground: #283618;
+  --popover: #fffdf7;
+  --popover-foreground: #283618;
+
+  /* Primary CTA: Burnt Copper (darkened slightly on text/hover for crisp contrast) */
+  --primary: #bc6c25;
+  --primary-foreground: #fefae0;
+
+  /* Secondary: Soft Olive-tinted cream surface */
+  --secondary: #f2edce;
+  --secondary-foreground: #283618;
+
+  /* Muted */
+  --muted: #f4efd2;
+  --muted-foreground: #5c6348;
+
+  /* Accent: Warm Ochre */
+  --accent: #dda15e;
+  --accent-foreground: #283618;
+
+  /* Olive brand accent / success */
+  --olive: #606c38;
+  --olive-foreground: #fefae0;
+  --success: #606c38;
+  --success-foreground: #fefae0;
+  --warning: #dda15e;
+  --warning-foreground: #283618;
+
+  /* Harmonized muted terracotta for destructive actions */
+  --destructive: #b44c36;
+  --destructive-foreground: #fefae0;
+
+  /* Borders & Focus */
+  --border: #e4dec0;
+  --input: #d9d1ab;
+  --ring: #dda15e;
+
+  /* Charts */
+  --chart-1: #606c38;
+  --chart-2: #bc6c25;
+  --chart-3: #dda15e;
+  --chart-4: #283618;
+  --chart-5: #8c9658;
+
+  /* Deep Forest Sidebar */
+  --sidebar: #283618;
+  --sidebar-foreground: #fefae0;
+  --sidebar-primary: #dda15e;
+  --sidebar-primary-foreground: #283618;
+  --sidebar-accent: #384a22;
+  --sidebar-accent-foreground: #fefae0;
+  --sidebar-border: #3a4a26;
+  --sidebar-ring: #dda15e;
+}
+
+.dark {
+  --background: #1b2410;
+  --foreground: #fefae0;
+  --card: #243016;
+  --card-foreground: #fefae0;
+  --popover: #243016;
+  --popover-foreground: #fefae0;
+
+  --primary: #dda15e;
+  --primary-foreground: #283618;
+
+  --secondary: #313f1e;
+  --secondary-foreground: #fefae0;
+
+  --muted: #2e3b1c;
+  --muted-foreground: #cbd0b4;
+
+  --accent: #bc6c25;
+  --accent-foreground: #fefae0;
+
+  --olive: #7a8a49;
+  --olive-foreground: #fefae0;
+  --success: #7a8a49;
+  --success-foreground: #fefae0;
+  --warning: #dda15e;
+  --warning-foreground: #283618;
+
+  --destructive: #c9624a;
+  --destructive-foreground: #fefae0;
+
+  --border: #3b4b26;
+  --input: #43542d;
+  --ring: #dda15e;
+
+  --chart-1: #8c9c55;
+  --chart-2: #dda15e;
+  --chart-3: #bc6c25;
+  --chart-4: #fefae0;
+  --chart-5: #606c38;
+
+  --sidebar: #161e0d;
+  --sidebar-foreground: #fefae0;
+  --sidebar-primary: #dda15e;
+  --sidebar-primary-foreground: #283618;
+  --sidebar-accent: #283618;
+  --sidebar-accent-foreground: #fefae0;
+  --sidebar-border: #2c381c;
+  --sidebar-ring: #dda15e;
 }
 
 @theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom brand palette utilities: bg-forest, text-olive, bg-cream, etc. */
+  --color-forest: var(--brand-forest);
+  --color-olive: var(--brand-olive);
+  --color-olive-foreground: var(--olive-foreground);
+  --color-cream: var(--brand-cream);
+  --color-ochre: var(--brand-ochre);
+  --color-copper: var(--brand-copper);
+  --color-copper-hover: var(--brand-copper-hover);
+
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+
+  /* shadcn/ui semantic color mappings */
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased selection:bg-ochre/40 selection:text-forest;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
 }
